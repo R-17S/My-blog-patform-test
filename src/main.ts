@@ -20,6 +20,7 @@ async function bootstrap() {
   console.log('✅ Оно работает, можно пока прочитать молитву духу машины');
 
   await app.listen(coreConfig.port);
+  console.log('✅ Тест коммит');
 
   const serverUrl = 'http://localhost:3003';
   // get the swagger json file (if app is running in development mode)
